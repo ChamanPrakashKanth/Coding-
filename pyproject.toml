@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physics-informed-turbine-efficiency"
+version = "1.0.0"
+description = "Physics-informed estimation of steam-turbine efficiency with CoolProp and PyTorch"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "CoolProp>=6.6",
+    "matplotlib>=3.8",
+    "numpy>=1.26,<3",
+    "torch>=2.2",
+]
+
+[project.scripts]
+turbine-efficiency = "turbine_efficiency:main"
+
+[tool.setuptools]
+py-modules = ["turbine_efficiency"]
